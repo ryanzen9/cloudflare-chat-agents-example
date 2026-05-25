@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-cloudflare *)",
+      "Bash(npm --version)",
+      "WebSearch",
+      "WebFetch(domain:developers.cloudflare.com)",
+      "Bash(npx create-cloudflare@latest --template cloudflare/agents-starter --help)",
+      "Read(//Users/ruby/Work/Example/**)",
+      "Bash(rm -rf ds-agent-example)",
+      "Bash(npx create-cloudflare@latest ds-agent-example --template cloudflare/agents-starter --no-deploy --no-git --accept-defaults)",
+      "Bash(npx create-cloudflare@latest ds-agent-example --template \"https://github.com/cloudflare/agents/tree/main/templates/starter\" --no-deploy --no-git --accept-defaults)",
+      "Bash(npx create-cloudflare@latest ds-agent-example --category remote-template --template \"github:cloudflare/agents/templates/starter\" --no-deploy --no-git --accept-defaults)",
+      "Bash(npx create-cloudflare@latest ds-agent-example --category remote-template --template \"https://github.com/cloudflare/agents-starter\" --no-deploy --no-git --accept-defaults)",
+      "Bash(npm install *)",
+      "Bash(npx wrangler *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)"
+    ]
+  }
+}
