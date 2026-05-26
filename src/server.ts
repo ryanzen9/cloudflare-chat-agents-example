@@ -1,7 +1,6 @@
-import { createWorkersAI } from "workers-ai-provider";
+import { AIChatAgent, type OnChatMessageOptions } from "@cloudflare/ai-chat";
 import { callable, routeAgentRequest, type Schedule } from "agents";
 import { getSchedulePrompt, scheduleSchema } from "agents/schedule";
-import { AIChatAgent, type OnChatMessageOptions } from "@cloudflare/ai-chat";
 import {
   convertToModelMessages,
   pruneMessages,
@@ -9,6 +8,7 @@ import {
   streamText,
   tool
 } from "ai";
+import { createWorkersAI } from "workers-ai-provider";
 import { z } from "zod";
 
 export class PersonalAssistant extends AIChatAgent<Env> {
