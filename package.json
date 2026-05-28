@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-decorators": "^7.29.0",
-    "@cloudflare/vite-plugin": "1.37.2",
+    "@cloudflare/vite-plugin": "^1.38.0",
     "@cloudflare/workers-types": "^4.20260521.1",
     "@rolldown/plugin-babel": "^0.2.3",
     "@tailwindcss/vite": "^4.3.0",
